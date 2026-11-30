@@ -5,9 +5,10 @@ body {
     display: flex;
     flex-direction: column;
     padding: 80px;
+    color: antiquewhite;
 }
 .background {
-    background-image: linear-gradient( to right, rgba(178, 34, 34, 0.479), rgba(255, 255, 255, 0.466), rgba(255, 255, 255, 0.466), rgba(0, 0, 255, 0.466));
+    background-image: linear-gradient( to right, rgba(178, 34, 34, 0.733), rgba(255, 255, 255, 0), rgba(255, 255, 255, 0), rgba(0, 0, 255, 0.603));
     background-size: cover;
     background-attachment: fixed;
     padding: 30px;
@@ -47,7 +48,7 @@ h1 {
 }
 .button {
     border-radius: 15px;
-    background-color: white;
+    background-color: rgba(219, 218, 218, 0.781);
     padding: 10px;
     max-width: max-content;
     margin-left: auto;
@@ -56,7 +57,7 @@ h1 {
 }
 .button2 {
     border-radius: 15px;
-    background-color: white;
+    background-color: rgba(255, 255, 255, 0.658);
     padding: 10px;
     max-width: max-content;
     margin-left: auto;
@@ -70,4 +71,8 @@ h1 {
     grid-template-rows: 1fr;
     grid-row-gap: 20px;
     grid-column-gap: 20px;
+}
+h1.button2 {
+    color: firebrick;
+    text-decoration: underline;
 }
