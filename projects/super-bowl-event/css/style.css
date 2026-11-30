@@ -1,0 +1,7 @@
+div {
+    text-align: center;
+    margin: 0px auto; 
+   min-width: min-content;
+    display: flex;
+    align-content: center;
+}
