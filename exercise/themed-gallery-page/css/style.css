@@ -19,16 +19,20 @@
     display: flex;
     text-align: center;
     justify-content: center;
-    background-color: #00BFFF;
+    background-color: rgb(0, 191, 255);
     color: #F5F7FF;
     gap: 100px;
 }
-.cover {
-    background-image: url(../../../../../../Pictures/photo-1767390771751-74513d2e00e9.jpg);
+#cover {
+  background-image: url("../images/snow-miku.avif");
+  background-size: cover;
+  min-height: 100vh;
+}
+.background {
+    background-image: linear-gradient( to right, rgba(178, 34, 34, 0), rgba(255, 255, 255, 0), rgba(255, 255, 255, 0), rgb(134, 206, 203);
     background-size: cover;
-    height: 100vh;
-    background-position: center center;
-    display: flex;
-    align-content: center;
-    justify-content: right;
+    background-attachment: fixed;
+}
+.meow {
+    color: rgb(134, 206, 203);
 }
