@@ -1,8 +1,8 @@
 .basic-grid-gallery {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    padding: 24px;
-    grid-template-rows: 1fr 1fr;
+    padding: 100px;
+    grid-template-rows: 1fr 1fr 1fr;
     grid-row-gap: 25px;
     grid-column-gap: 25px;
 }
@@ -29,10 +29,23 @@
   min-height: 100vh;
 }
 .background {
-    background-image: linear-gradient( to right, rgba(178, 34, 34, 0), rgba(255, 255, 255, 0), rgba(255, 255, 255, 0), rgb(134, 206, 203);
-    background-size: cover;
-    background-attachment: fixed;
+  background-image: linear-gradient(to right,
+    rgba(178, 34, 34, 0),
+    rgba(134, 206, 202, 0),
+    rgba(134, 206, 202, 0.74),
+    rgb(134, 206, 202)
+  );
+  background-size: cover;
+  background-attachment: fixed;
+  height: 100vh;
+  display: flex;
+  justify-content: end;
+  align-items: center;
 }
-.meow {
-    color: rgb(134, 206, 203);
+#meow {
+  color: #F5F7FF;
+  margin-right: 30px;
+}
+.bottom {
+    background-color: #BEC8D1;
 }
