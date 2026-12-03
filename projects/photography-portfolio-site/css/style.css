@@ -1,0 +1,45 @@
+.navbar {
+    display: flex;
+    gap: 60px;
+    align-items: right;
+    padding: 10px 10vw;
+    justify-content: center;
+    background-color: #36454F;
+    color: #FAF9F6;
+}
+.logo {
+    font-size: 35px;
+    margin-right: 500px;
+}
+#cover {
+  background-image: url("../images/urban-hi-res-2nse.jpg");
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+.button {
+    border-radius: 10px;
+    background-color: #8C92AC;
+    padding: 10px;
+    color:  #36454F;
+    max-width: max-content;
+}
+.hero-heading {
+    color: #FAF9F6;
+    font-size: 50px;
+}
+.center {
+    justify-items: center;
+    margin-top: 200px;
+}
+a:link {
+    color: #36454F;
+    text-decoration: none;
+}
+a:hover {
+    color: #FAF9F6;
+}
+a:visited {
+    color: #36454F;
+}
