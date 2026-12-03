@@ -20,9 +20,9 @@
 }
 .button {
     border-radius: 10px;
-    background-color: #8C92AC;
+    background-color: #36454F;
     padding: 10px;
-    color:  #36454F;
+    color:  #FAF9F6;
     max-width: max-content;
 }
 .hero-heading {
@@ -34,12 +34,24 @@
     margin-top: 200px;
 }
 a:link {
-    color: #36454F;
+    color: #FAF9F6;
     text-decoration: none;
 }
 a:hover {
-    color: #FAF9F6;
+    color: #B2BEB5;
 }
 a:visited {
     color: #36454F;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 200px;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-row-gap: 10px;
+    grid-column-gap: 10px;
+}
+.gallery-back {
+    background-color: #B2BEB5;
+    background-size: contain;
 }
