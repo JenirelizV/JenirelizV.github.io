@@ -41,17 +41,60 @@ a:hover {
     color: #B2BEB5;
 }
 a:visited {
-    color: #36454F;
+    color: #FAF9F6;
 }
 .gallery {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    padding: 200px;
-    grid-template-rows: 1fr 1fr 1fr;
-    grid-row-gap: 10px;
-    grid-column-gap: 10px;
+    display: flexbox;
+    justify-content: center;
+    column-count: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: #FAF9F6;
+    padding: 20px;
+    border: 30px, solid,#36454F;
 }
 .gallery-back {
     background-color: #B2BEB5;
     background-size: contain;
+    padding: 190px;
+}
+.bottom-bar {
+    display: flex;
+    gap: 60px;
+    padding: 10px 10vw;
+    justify-content: center;
+    background-color: #36454F;
+    color: #36454F;
+}
+.niconne {
+  font-family: "Niconne", cursive;
+  font-weight: 200;
+  font-size: 50px;
+  font-style: normal;
+}
+.items {
+    margin-top: 45px;
+    font-family: "Cantata One", serif;
+    font-weight: 10;
+    font-style: normal;
+    font-size: 20px;
+}
+#card { 
+    box-shadow: 6px 6px 12px #1f1f1f;
+    text-align: center;
+    margin: 24px; 
+    padding: 24px;
+    background-color: #FAF9F6;
+}
+#cantata {
+  font-family: "Cantata One", serif;
+  font-weight: 10;
+  font-style: normal;
+}
+.size {
+    font-size: 40px;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
 }
